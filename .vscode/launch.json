@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (CMake)",
+      "type": "cppdbg", // Or "cppgdb" for GDB, "cppvsdbg" for MSVC
+      "request": "launch",
+      "program": "${workspaceFolder}/build/my_project", // Adjust path to your executable
+      "args": [],
+      "stopAtEntry": true,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": true,
+      "MIMode": "gdb", // Or "lldb", "msvc"
+      "miDebuggerPath": "/usr/bin/gdb", // Path to your debugger (e.g., gdb, lldb)
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
